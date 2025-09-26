@@ -1,0 +1,7 @@
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\HolaMundoApi.exe
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\appsettings.Development.json
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\appsettings.json
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\HolaMundoApi.dll
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\HolaMundoApi.deps.json
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\HolaMundoApi.runtimeconfig.json
+C:\Users\Manuel Castellanos\Documents\UMG\Desarrollo web\Laboratorio 2\HolaMundoApi\publish\HolaMundoApi.pdb
